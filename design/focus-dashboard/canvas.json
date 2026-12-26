@@ -1,0 +1,197 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-21T15:05:00Z"
+ },
+ "title": "Cache focus dashboard",
+ "launch": {
+  "view": "canvas",
+  "page": "opt1"
+ },
+ "pages": [
+  {
+   "id": "opt1",
+   "name": "Dashboard"
+  },
+  {
+   "id": "sidebar",
+   "name": "Sidebar"
+  },
+  {
+   "id": "tools",
+   "name": "Tools"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1200,
+   "title": "Focus dashboard \u00b7 Desktop",
+   "expand": "fill",
+   "page": "opt1",
+   "is_interactive": true
+  },
+  "MainEdit.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 1200,
+   "title": "Arranging \u00b7 panel minimized, sidebar locked",
+   "expand": "fill",
+   "page": "opt1",
+   "is_interactive": true
+  },
+  "MainTasks.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 1200,
+   "title": "Task widgets \u00b7 list + board, settings open (customizing)",
+   "expand": "fill",
+   "page": "opt1",
+   "is_interactive": true
+  },
+  "Tasks.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1120,
+   "title": "Tasks \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "Projects.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Areas and projects \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "Calendar.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Calendar \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "Notes.dc.html": {
+   "x": 0,
+   "y": 1220,
+   "w": 1440,
+   "h": 980,
+   "title": "Notes \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "Cards.dc.html": {
+   "x": 1520,
+   "y": 1220,
+   "w": 1440,
+   "h": 820,
+   "title": "Flashcards \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "Habits.dc.html": {
+   "x": 3040,
+   "y": 1220,
+   "w": 1440,
+   "h": 820,
+   "title": "Habits \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "Goals.dc.html": {
+   "x": 0,
+   "y": 2440,
+   "w": 1440,
+   "h": 820,
+   "title": "Goals \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "Review.dc.html": {
+   "x": 1520,
+   "y": 2440,
+   "w": 1440,
+   "h": 960,
+   "title": "Review \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "CheckIn.dc.html": {
+   "x": 3040,
+   "y": 2440,
+   "w": 1440,
+   "h": 960,
+   "title": "Check-in \u00b7 Desktop",
+   "expand": "fill",
+   "page": "tools",
+   "is_interactive": true
+  },
+  "Sidebar.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1120,
+   "title": "Sidebar states",
+   "expand": "fill",
+   "page": "sidebar",
+   "is_interactive": false
+  },
+  "Settings.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Settings dialog \u00b7 Account",
+   "expand": "fill",
+   "page": "sidebar",
+   "is_interactive": true
+  },
+  "SettingsFocus.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Settings dialog \u00b7 Focus and capacity",
+   "expand": "fill",
+   "page": "sidebar",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Sidebar.dc.html",
+  "SettingsFocus.dc.html",
+  "Settings.dc.html",
+  "MainTasks.dc.html",
+  "MainEdit.dc.html",
+  "Tasks.dc.html",
+  "Projects.dc.html",
+  "Calendar.dc.html",
+  "Notes.dc.html",
+  "Cards.dc.html",
+  "Habits.dc.html",
+  "Goals.dc.html",
+  "Review.dc.html",
+  "CheckIn.dc.html"
+ ],
+ "notes": {},
+ "designSystems": []
+}
